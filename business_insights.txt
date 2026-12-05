@@ -1,0 +1,41 @@
+CUSTOMER CHURN ANALYSIS
+BUSINESS INSIGHTS AND RECOMMENDATIONS
+
+1. Overall Customer Churn
+The overall customer churn rate is 26.54%.
+The company should focus on improving customer retention.
+
+2. Contract Type
+Month-to-month customers have a churn rate of 42.71%.
+The company can encourage customers to choose longer contracts.
+
+3. Customer Tenure
+Customers with 0-12 months of tenure have a churn rate of 47.44%.
+Improving onboarding and early customer support may help reduce churn.
+
+4. Payment Method
+Electronic check users have the highest churn rate at 45.29%.
+The company can investigate payment-related issues and promote automatic payments.
+
+5. Internet Service
+Fiber optic customers have a churn rate of 41.89%.
+The company should investigate service quality, pricing and customer expectations.
+
+6. Technical Support
+Customers without technical support have a churn rate of 41.64%.
+Improving technical support access may help improve retention.
+
+7. Monthly Charges
+Customers who left pay an average of $74.44 per month,
+compared with $61.27 for retained customers.
+The company should investigate whether pricing or service value
+is contributing to customer dissatisfaction.
+
+CONCLUSION
+
+The analysis identifies customer tenure, contract type,
+payment method, internet service and technical support
+as useful factors associated with customer churn.
+
+The company should prioritize early customer engagement,
+better support services and customer retention strategies.
